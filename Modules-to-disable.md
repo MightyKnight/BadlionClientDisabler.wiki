@@ -45,6 +45,7 @@
 + Clock
 + Combo Counter
 + Coordinates
+    + roundLocation
     + biomeEnabled
     + directionEnabled
     + chunksEnabled
@@ -59,6 +60,7 @@
     + textModShowChunks
 + CPS
     + reversed
+    + showDecimal
     + textModShowPrefix
 + Crosshair
     + visibleHideGui
@@ -96,8 +98,8 @@
     + xporbHitboxesEnabled
 + InventoryBlur
 + Item Counter
-+ ItemInfo
 + Item Physics
++ ItemInfo
 + Keystrokes
 + LevelHead
 + Memory
@@ -132,6 +134,7 @@
 + TeamSpeak
 + TimeChanger
 + Timers
++ ToggleChat
 + ToggleSneak
     + inventorySneak
 + ToggleSprint
