@@ -14,6 +14,7 @@
     + fishingRod
     + swordSwing
     + bowAnimation
+    + alwaysSwing
 + ArmorStatus
     + showMaxDurability
     + showPercentage
@@ -22,11 +23,13 @@
     + leggingPiece
     + chestPiece
     + helmetPiece
+    + offHandPiece
 + AutoFriend
 + AutoGG
 + AutoText
 + AutoTip
 + Block Overlay
++ BlockInfo
 + BossBar
 + Chat
     + textBackgroundShadow
@@ -61,7 +64,6 @@
 + CPS
     + reversed
     + showDecimal
-    + textModShowPrefix
 + Crosshair
     + visibleHideGui
     + visibleDebugScreen
@@ -75,6 +77,7 @@
     + outline
     + dot
     + vanillaBlendering
++ Custom Fonts
 + Direction
 + EnchantGlint
 + FOV Changer
@@ -98,10 +101,13 @@
     + xporbHitboxesEnabled
 + InventoryBlur
 + Item Counter
++ Item Info
 + Item Physics
-+ ItemInfo
++ Item Tracker
++ JustEnoughItems
 + Keystrokes
 + LevelHead
++ Light Overlay
 + Memory
 + MiniMap
 + MLG Cobweb
@@ -110,6 +116,7 @@
 + Music
 + Name History
 + NickHider
++ NotEnoughUpdates
 + Notifications
 + Pack Display
 + Particles
@@ -118,6 +125,7 @@
 + Player Counter
 + PotionStatus
 + Protection
++ Quickplay
 + Reach Display
 + Replay
 + Saturation
@@ -140,4 +148,6 @@
 + ToggleSprint
     + flySpeed
 + Waypoints
++ WeatherChanger
++ World Edit CUI
 + Zoom
