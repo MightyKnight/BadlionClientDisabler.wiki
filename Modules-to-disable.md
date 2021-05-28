@@ -119,6 +119,7 @@
 + NotEnoughUpdates
 + Notifications
 + Pack Display
++ Pack Tweaks
 + Particles
 + Perspective
 + Ping
